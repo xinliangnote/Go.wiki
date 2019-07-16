@@ -8,11 +8,11 @@
 
 - [03-数组](https://github.com/xinliangnote/Go/blob/master/00-基础语法/03-数组.md)
 
-- [04-Slice 切片](https://github.com/xinliangnote/Go/blob/master/00-基础语法/04-Slice 切片.md)
+- [04-Slice 切片](https://github.com/xinliangnote/Go/blob/master/00-基础语法/04-Slice%20切片.md)
 
-- [05-Struct 结构体](https://github.com/xinliangnote/Go/blob/master/00-基础语法/05-Struct 结构体.md)
+- [05-Struct 结构体](https://github.com/xinliangnote/Go/blob/master/00-基础语法/05-Struct%20结构体.md)
 
-- [06-Map 集合](https://github.com/xinliangnote/Go/blob/master/00-基础语法/06-Map 集合.md)
+- [06-Map 集合](https://github.com/xinliangnote/Go/blob/master/00-基础语法/06-Map%20集合.md)
 
 - [07-循环](https://github.com/xinliangnote/Go/blob/master/00-基础语法/07-循环.md)
 
