@@ -23,3 +23,5 @@
 - [01-框架安装](https://github.com/xinliangnote/Go/blob/master/01-Gin框架/01-框架安装.md)
 
 - [02-路由配置](https://github.com/xinliangnote/Go/blob/master/01-Gin框架/02-路由配置.md)
+
+- [03-日志记录](https://github.com/xinliangnote/Go/blob/master/01-Gin框架/03-日志记录.md)
